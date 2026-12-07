@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/pdf/1708.05031.pdf"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/pdf/2005.09683.pdf"
+  },
+  "conflicting_claim": "Neural Collaborative Filtering (NeuMF) with MLP interaction functions outperforms traditional dot-product Matrix Factorization on implicit-feedback recommendation benchmarks.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.2, Table 2 & Figure 4: Reports that NeuMF achieves the highest Hit Ratio (HR@10) and NDCG@10 across MovieLens and Pinterest datasets, outperforming standard Matrix Factorization baselines.",
+  "evidence_b": "Section 3.3, Table 1: Re-evaluates the exact same datasets and protocol with proper hyperparameter tuning and finds that simple dot-product Matrix Factorization outperforms NeuMF on almost all metrics.",
+  "explanation": "Paper A concludes that learning user-item interaction functions via deep neural networks is superior to inner products. Paper B attempts to reproduce these gains and demonstrates that properly tuned dot-product Matrix Factorization matches or beats NeuMF, showing the reported neural advantage was an artifact of weak baseline tuning."
+}

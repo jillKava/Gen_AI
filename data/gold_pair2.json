@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": "Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/pdf/2303.11366.pdf"
+  },
+  "paper_b": {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/pdf/2310.01798.pdf"
+  },
+  "conflicting_claim": "Large Language Models can reliably improve their reasoning performance by reflecting on and revising their own previous outputs.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 4, Table 1 & Figure 3: Shows that iterative verbal self-reflection (Reflexion) produces major accuracy gains over baseline models across HotPotQA reasoning, AlfWorld decision-making, and coding benchmarks.",
+  "evidence_b": "Section 3.1, Table 1 & Table 2: Demonstrates that without external oracle labels to tell the model when to stop or whether an answer is wrong, intrinsic self-correction consistently lowers reasoning accuracy on GSM8K and CommonSenseQA.",
+  "explanation": "Paper A presents verbal self-reflection as an effective way for language agents to correct reasoning mistakes across trials. Paper B directly challenges this conclusion, proving that prior gains relied on external feedback signals and that pure intrinsic self-correction causes LLMs to change correct answers into incorrect ones."
+}

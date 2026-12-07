@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/pdf/2201.11903.pdf"
+  },
+  "paper_b": {
+    "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+    "authors": "Iman Mirzadeh, Keivan Alizadeh, Hooman Shahrokhi, Oncel Tuzel, Samy Bengio, Mehrdad Farajtabar",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/pdf/2410.05229.pdf"
+  },
+  "conflicting_claim": "Chain-of-Thought prompting unlocks genuine, robust multi-step mathematical reasoning capabilities in Large Language Models.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3, Figure 4 & Table 1: Demonstrates that Chain-of-Thought prompting more than doubles solve rates on static grade-school math benchmarks (GSM8K), establishing CoT as an effective method for arithmetic reasoning.",
+  "evidence_b": "Section 4.1\u20134.4, Figure 1 & Figure 5: Replaces static GSM8K evaluation with dynamically generated symbolic templates (GSM-Symbolic) and shows high variance when changing numbers and up to a 65% accuracy drop when adding a single irrelevant clause.",
+  "explanation": "Paper A evaluates reasoning on static benchmarks like GSM8K and concludes that CoT prompting elicits strong mathematical reasoning. Paper B critiques static benchmark methodology by introducing symbolic variations and distractor clauses, showing that CoT performance relies heavily on surface pattern matching rather than genuine logical reasoning."
+}

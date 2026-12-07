@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that chain-of-thought prompting enables large language models to achieve robust state-of-the-art mathematical reasoning on benchmarks like GSM8K, whereas Paper B claims that current LLMs lack true robust reasoning, showing severe performance drops when facing minor variations in question templates or irrelevant clauses.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A evaluates large language models using standard prompts and benchmarks like GSM8K, concluding that intermediate reasoning steps successfully unlock strong math capabilities. Conversely, Paper B tests models with newly derived symbolic variations of the same benchmark and finds that performance is highly unstable and fragile. This represents a direct contradiction regarding the true reliability and depth of reasoning exhibited by these models."
+}
